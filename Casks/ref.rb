@@ -1,6 +1,6 @@
 cask "ref" do
-  version "0.3.58"
-  sha256 "dae18b61dc730937f6bfd4fa70120dde7e09dc99f7f6d14239d9b4f645f5a46d"
+  version "0.3.59"
+  sha256 "c4569cbec34f281d80eab266ad9164a3daaa476d61b1dbcb8383c1513a2f2686"
 
   url "https://github.com/ddhjy/ref-releases/releases/download/v#{version}/Ref-#{version}.dmg"
   name "Ref"
